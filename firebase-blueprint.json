@@ -1,0 +1,46 @@
+{
+  "entities": {
+    "sessions": {
+      "title": "Inventory Session",
+      "description": "Stock counting session containing all items, headers, metadata and audit logs.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "status": { "type": "string" },
+        "totalItems": { "type": "number" },
+        "countedItems": { "type": "number" },
+        "divergentItems": { "type": "number" },
+        "items": { "type": "array" },
+        "headers": { "type": "array" },
+        "columnMappings": { "type": "object" },
+        "operator": { "type": "string" },
+        "tags": { "type": "array" }
+      },
+      "required": ["id", "name", "createdAt"]
+    },
+    "app_state": {
+      "title": "App State",
+      "description": "Stores global app states such as active session id and preferences.",
+      "type": "object",
+      "properties": {
+        "key": { "type": "string" },
+        "value": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["key"]
+    }
+  },
+  "rules": {
+    "sessions": {
+      "read": "true",
+      "write": "true"
+    },
+    "app_state": {
+      "read": "true",
+      "write": "true"
+    }
+  }
+}

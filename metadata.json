@@ -1,0 +1,6 @@
+{
+  "name": "CONTAGEM DE ESTOQUE | BGST",
+  "description": "Sistema completo de inventário e contagem de estoque com leitura e exportação dinâmica de CSV, KPIs em tempo real, auditoria e edição de produtos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
